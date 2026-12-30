@@ -31,6 +31,7 @@ Publications
 Research and academic experience
 ======
 * Graduate Research Assistant, Cyber Science Lab, School of Computer Science, University of Guelph, Canada
+* Teaching Assistant, CIS*2170 User Interface Design, School of Computer Science, University of Guelph, Winter 2027
 * Assistant Lecturer (on study leave), Computer Science Department, Bindura University of Science Education, Zimbabwe, Jan. 2023 - Present
   * Instructed and mentored 100+ undergraduate students in the Mini Software Project course; supervised 15+ project teams
   * Taught Networking & Cloud Computing, Programming, and Cybersecurity Fundamentals
