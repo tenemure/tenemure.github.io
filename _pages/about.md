@@ -23,4 +23,4 @@ Previously, I completed an M.S. in Cybersecurity at Yeshiva University's Katz Sc
 Contact
 ======
 * Email: [tnemure@uoguelph.ca](mailto:tnemure@uoguelph.ca)
-* School of Computer Science, University of Guelph, Guelph, Ontario, Canada
+* SoCS, University of Guelph, Guelph, Ontario, Canada
