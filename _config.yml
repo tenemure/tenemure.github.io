@@ -23,7 +23,7 @@ repository               : "tenemure/tenemure.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpg"
+  avatar           : "tendai-nemure.jpg"
   name             : "Tendai Nemure"
   pronouns         : # example: "she/her"  
   bio              : "PhD Researcher @ Cyber Science Lab, University of Guelph | AI Forensics"
